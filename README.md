@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://github.com/hrix7/Biomedical-Engineering-Portfolio"><img src="assets/rosewood-v2/icons/portfolio.svg" width="16" height="16" alt="" /> PORTFOLIO</a> &nbsp; · &nbsp;
   <a href="https://github.com/hrix7/Conference-Publications"><img src="assets/rosewood-v2/icons/research.svg" width="16" height="16" alt="" /> RESEARCH</a> &nbsp; · &nbsp;
+  <a href="https://scholar.google.com/citations?hl=en&amp;view_op=list_works&amp;gmla=AN_4Zu_X8YjusoK6wt5sQfS3gBr7s8WlkhmVwMPs66abbDqP6N8j99bNU639vti3owzxk-hIv21z2kAeIVS99WlKIvrs&amp;user=wsbEdTMAAAAJ"><img src="assets/rosewood-v2/icons/research.svg" width="16" height="16" alt="" /> GOOGLE SCHOLAR</a> &nbsp; · &nbsp;
   <a href="#project-index"><img src="assets/rosewood-v2/icons/grid.svg" width="16" height="16" alt="" /> PROJECT INDEX</a> &nbsp; · &nbsp;
   <a href="#experience"><img src="assets/rosewood-v2/icons/portfolio.svg" width="16" height="16" alt="" /> EXPERIENCE</a> &nbsp; · &nbsp;
   <a href="#certifications"><img src="assets/rosewood-v2/icons/education.svg" width="16" height="16" alt="" /> CERTIFICATIONS</a>
